@@ -1,4 +1,4 @@
-
+![](https://github.com/AleksandraBoskovic/RG87-skijanje/blob/master/2.png)
 Uradjeno:
 Postavljene jelke kao granicnici za stazu
 
